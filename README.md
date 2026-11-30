@@ -16,7 +16,7 @@ Building at the intersection of silicon, systems, and software.
 
 ## About
 
-ECE undergraduate at ACE Engineering College, Hyderabad. My interest lies in digital design, computer architecture, and the hardware layer beneath the software — currently building foundational projects in Verilog and digital logic while working through RTL and FPGA fundamentals. Alongside that, I build practical software: AI/ML tools, computer vision, and interactive web applications.
+ECE undergraduate at ACE Engineering College, Hyderabad. My interest lies in digital design, computer architecture, and the hardware layer beneath the software — I build browser-based tools for digital design, RTL and protocol learning (the Silicon Studio ecosystem), alongside Verilog hardware projects. I also build practical software: AI/ML tools, computer vision, and interactive web applications.
 
 The long-term direction is toward semiconductor engineering and computer architecture research; the projects below reflect where that journey currently stands.
 
@@ -29,10 +29,13 @@ The long-term direction is toward semiconductor engineering and computer archite
 <td valign="top" width="50%">
 
 **Digital Design & Logic**
-Boolean minimization, combinational/sequential logic, Verilog
+Boolean minimization, combinational/sequential logic, FSMs, Verilog/SystemVerilog, RTL tooling
 
 **Computer Architecture (Foundational)**
 Single-cycle CPU design, datapath & control unit design
+
+**Hardware Interfaces**
+UART, SPI, I²C, FIFOs, waveform analysis
 
 </td>
 <td valign="top" width="50%">
@@ -41,11 +44,32 @@ Single-cycle CPU design, datapath & control unit design
 Deepfake detection, perceptual hashing, resume/ATS analysis
 
 **Web & Interactive Systems**
-Three.js, WebAR (MediaPipe), Flask, TypeScript
+React, TypeScript, Three.js, WebAR (MediaPipe), Flask
 
 </td>
 </tr>
 </table>
+
+<br>
+
+## Silicon Studio
+
+An interactive workspace for digital hardware engineering: ten browser-based tools, each with its own guide. Hub: [silicon-studio](https://github.com/Rohankumar2201/silicon-studio) · Directory: [silicon-studio-projects](https://github.com/Rohankumar2201/silicon-studio-projects)
+
+| # | Tool | What it does | Live | Source |
+|:-:|:--|:--|:-:|:-:|
+| 1 | **Sankshepa K-map Solver** | Karnaugh map minimizer (2–4 variables) using Quine-McCluskey | [Launch ↗](https://rohankumar2201.github.io/Sankshepa-kmap-solver/) | [Code](https://github.com/Rohankumar2201/Sankshepa-kmap-solver) |
+| 2 | **Verilog Templates** | 48 reusable Verilog/SystemVerilog RTL templates in 10 categories | [Launch ↗](https://verilog-templates.vercel.app/) | [Code](https://github.com/Rohankumar2201/verilog-templates) |
+| 3 | **Digital Logic Playground** | Drag-and-drop gate, flip-flop and clocked circuit simulator | [Launch ↗](https://digital-logic-playground.vercel.app/) | [Code](https://github.com/Rohankumar2201/digital-logic-playground) |
+| 4 | **Verilog Waveform Viewer** | VCD viewer with zoom, cursors and timing measurement | [Launch ↗](https://verilog-waveform-viewer.vercel.app/) | [Code](https://github.com/Rohankumar2201/verilog-waveform-viewer) |
+| 5 | **Boolean Expression Solver** | Truth tables, SOP/POS minimization, QM trace, equivalence check | [Launch ↗](https://boolean-expression-solver-three.vercel.app/) | [Code](https://github.com/Rohankumar2201/Boolean-expression-solver) |
+| 6 | **RTL Circuit Visualizer** | Turns Verilog/SystemVerilog into an inspectable hardware diagram | [Launch ↗](https://rtl-circuit-visualizer.vercel.app/) | [Code](https://github.com/Rohankumar2201/RTL-circuit-visualizer) |
+| 7 | **FSM Designer** | Draw an FSM, get Verilog/SystemVerilog, state table and simulation | [Launch ↗](https://fsm-designer-xi.vercel.app/) | [Code](https://github.com/Rohankumar2201/FSM-designer) |
+| 8 | **UART Generator** | Generates UART TX/RX RTL and a self-checking testbench | [Launch ↗](https://uart-generator.vercel.app/) | [Code](https://github.com/Rohankumar2201/UART-generator) |
+| 9 | **SPI Visualizer** | SPI timing waveforms for all four modes, with sampling edges marked | [Launch ↗](https://spi-visualizer.vercel.app/) | [Code](https://github.com/Rohankumar2201/SPI-visualizer) |
+| 10 | **I²C Visualizer** | SCL/SDA waveforms, ACK/NACK, repeated START, addressing | [Launch ↗](https://i2c-visualizer.vercel.app/) | [Code](https://github.com/Rohankumar2201/i2c-visualizer) |
+
+Related: [FIFO Generator](https://github.com/Rohankumar2201/fifo-generator) (sync and async Gray-pointer FIFO RTL generator), part of the wider VLSI Engineering Playground.
 
 <br>
 
@@ -126,6 +150,10 @@ Analyzes a resume against any job role — ATS score, skill gaps, and an improve
 
 | Project | Description | Stack |
 |:--|:--|:--|
+| [Prayogshala — DLD Lab](https://github.com/Rohankumar2201/Prayogshala-DLD-LAB) | Browser-based Digital Logic Design trainer-kit simulator with breadboard, ICs and real wiring-based simulation ([live](https://rohankumar2201.github.io/Prayogshala-DLD-LAB/)) | HTML |
+| [Silicon Memory](https://github.com/Rohankumar2201/silicon-memory) | RTL/FPGA debugging agent that remembers past debugging sessions (Hindsight memory + Claude) | TypeScript |
+| [FIFO Generator](https://github.com/Rohankumar2201/fifo-generator) | Configure, simulate and generate sync/async FIFOs in Verilog/SystemVerilog with a testbench | JavaScript |
+| [Portfolio](https://github.com/Rohankumar2201/portfolio-rohan) | Personal portfolio website | CSS |
 | [ResumeRadar](https://github.com/Rohankumar2201/resumeradar) | AI resume ATS scorer with direct, specific feedback | TypeScript |
 | [Open Student Stack](https://github.com/Rohankumar2201/Open-student-stack) | Curated free resources, tools, and internships for students | JavaScript |
 | [Taskr](https://github.com/Rohankumar2201/taskr) | Task manager for creating, editing, and tracking daily tasks | JavaScript |

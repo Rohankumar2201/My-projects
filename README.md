@@ -16,7 +16,7 @@ Building at the intersection of silicon, systems, and software.
 
 ## About
 
-ECE undergraduate at ACE Engineering College, Hyderabad. My interest lies in digital design, computer architecture, and the hardware layer beneath the software — I build browser-based tools for digital design, RTL and protocol learning (the Silicon Studio ecosystem), alongside Verilog hardware projects. I also build practical software: AI/ML tools, computer vision, and interactive web applications.
+ECE undergraduate at ACE Engineering College, Hyderabad. My interest lies in digital design, computer architecture, and the hardware layer beneath the software — I build browser-based tools for digital design, RTL and protocol learning (the Silicon Studio ecosystem), alongside Verilog hardware projects. I also build interactive web applications and AI-assisted engineering tools.
 
 The long-term direction is toward semiconductor engineering and computer architecture research; the projects below reflect where that journey currently stands.
 
@@ -40,11 +40,8 @@ UART, SPI, I²C, FIFOs, waveform analysis
 </td>
 <td valign="top" width="50%">
 
-**AI & Computer Vision**
-Deepfake detection, perceptual hashing, resume/ATS analysis
-
 **Web & Interactive Systems**
-React, TypeScript, Three.js, WebAR (MediaPipe), Flask
+React, TypeScript, Vite, Tailwind, Vercel
 
 </td>
 </tr>
@@ -75,74 +72,12 @@ Related: [FIFO Generator](https://github.com/Rohankumar2201/fifo-generator) (syn
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [AstraShield](https://github.com/Rohankumar2201/astrashield)
-AI-powered detection system for deepfakes, voice clones, and forged documents.
-
-`Python`
-
-**[Explore →](https://github.com/Rohankumar2201/astrashield)**
-
-</td>
-<td width="50%" valign="top">
-
-### [Mediatrace](https://github.com/Rohankumar2201/Mediatrace)
-Detects unauthorized re-uploads of sports video content on YouTube using perceptual hash fingerprinting and frame-level comparison.
-
-`Python` `Flask` `OpenCV`
-
-**[Explore →](https://github.com/Rohankumar2201/Mediatrace)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [4-bit CPU (Verilog)](https://github.com/Rohankumar2201/4bit-cpu-verilog)
 A synthesizable 4-bit single-cycle processor with Harvard architecture — ALU, register file, control unit, and a self-checking testbench, verified against a golden model.
 
 `Verilog`
 
 **[Explore →](https://github.com/Rohankumar2201/4bit-cpu-verilog)**
-
-</td>
-<td width="50%" valign="top">
-
-### [TejasAR](https://github.com/Rohankumar2201/TejasAR)
-Browser-based augmented reality experience with real-time hand tracking — gesture detection, particle effects, and reactive audio, zero installation required.
-
-`JavaScript` `MediaPipe`
-
-**[Explore →](https://github.com/Rohankumar2201/TejasAR)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Mission Mars](https://github.com/Rohankumar2201/mission-mars)
-Cinematic scroll-based Mars mission experience — animated starfield, live HUD, and timed mission challenges.
-
-`Three.js` `GSAP`
-
-**[Explore →](https://github.com/Rohankumar2201/mission-mars)**
-
-</td>
-<td width="50%" valign="top">
-
-### [SKILLGAP-AI](https://github.com/Rohankumar2201/SKILLGAP-AI)
-Analyzes a resume against any job role — ATS score, skill gaps, and an improvement roadmap, running entirely client-side.
-
-`JavaScript`
-
-**[Explore →](https://github.com/Rohankumar2201/SKILLGAP-AI)**
-
-</td>
-</tr>
-</table>
 
 <br>
 
@@ -154,10 +89,6 @@ Analyzes a resume against any job role — ATS score, skill gaps, and an improve
 | [Silicon Memory](https://github.com/Rohankumar2201/silicon-memory) | RTL/FPGA debugging agent that remembers past debugging sessions (Hindsight memory + Claude) | TypeScript |
 | [FIFO Generator](https://github.com/Rohankumar2201/fifo-generator) | Configure, simulate and generate sync/async FIFOs in Verilog/SystemVerilog with a testbench | JavaScript |
 | [Portfolio](https://github.com/Rohankumar2201/portfolio-rohan) | Personal portfolio website | CSS |
-| [ResumeRadar](https://github.com/Rohankumar2201/resumeradar) | AI resume ATS scorer with direct, specific feedback | TypeScript |
-| [Open Student Stack](https://github.com/Rohankumar2201/Open-student-stack) | Curated free resources, tools, and internships for students | JavaScript |
-| [Taskr](https://github.com/Rohankumar2201/taskr) | Task manager for creating, editing, and tracking daily tasks | JavaScript |
-| [Sankshepa — K-Map Solver](https://github.com/Rohankumar2201/Sankshepa-kmap-solver) | Client-side Karnaugh map minimizer (2–4 variables) using Quine-McCluskey | JavaScript |
 
 <br>
 

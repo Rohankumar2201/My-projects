@@ -16,7 +16,7 @@ Building at the intersection of silicon, systems, and software.
 
 ## About
 
-ECE undergraduate at ACE Engineering College, Hyderabad. My interest lies in digital design, computer architecture, and the hardware layer beneath the software — I build browser-based tools for digital design, RTL and protocol learning (the Silicon Studio ecosystem), alongside Verilog hardware projects. I also build interactive web applications and AI-assisted engineering tools.
+ECE undergraduate. My interest lies in digital design, computer architecture, and the hardware layer beneath the software — I build browser-based tools for digital design, RTL and protocol learning (the Silicon Studio ecosystem), alongside Verilog hardware projects. I also build interactive web applications and AI-assisted engineering tools.
 
 The long-term direction is toward semiconductor engineering and computer architecture research; the projects below reflect where that journey currently stands.
 
